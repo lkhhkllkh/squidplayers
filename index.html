@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Squid Players</title>
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav">
+      <div class="logo">
+        <div class="logo-symbols">○ △ □</div>
+        <div>Squid Players</div>
+      </div>
+
+      <div class="nav-links">
+        <button class="nav-btn active" data-target="home">Главная</button>
+        <button class="nav-btn" data-target="players">Игроки</button>
+        <button class="nav-btn" data-target="games">Игры</button>
+        <button class="nav-btn" data-target="odds">Шансы на победу</button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="section active">
+      <div class="hero">
+        <div class="hero-content">
+          <div class="badge">Фан-энциклопедия Игры в кальмара</div>
+          <h1>Squid <span>Players</span></h1>
+
+          <div class="hero-text">
+            Основная причина создания Игр — абсолютная, выжигающая душу скука богатых людей.
+            О Иль-Нам был невероятно успешным финансистом и ростовщиком. Он сколотил
+            колоссальное состояние, но в какой-то момент понял, что огромные деньги лишили
+            его жизнь всякой радости.
+          </div>
+
+          <div class="hero-grid">
+            <div class="info-card">
+              <b>Зачем создали Игры</b>
+              <p>Иль-Нам и его сверхбогатые клиенты захотели вернуть первобытный азарт, где на кону стоит самое ценное — человеческая жизнь.</p>
+            </div>
+            <div class="info-card">
+              <b>Как отбирали игроков</b>
+              <p>Организаторы искали людей на дне финансовой пропасти, погрязших в долгах и отчаянии, давая им иллюзию выбора.</p>
+            </div>
+            <div class="info-card">
+              <b>Почему детские игры</b>
+              <p>Невинные корейские игры детства превратили в циничную кровавую бойню, чтобы усилить контраст между воспоминаниями и смертью.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="content-card">
+        <h3>Как создавалась Игра?</h3>
+        <p>
+          Иль-Нам с друзьями решили организовать тотализатор, но вместо лошадей на скачках
+          делать ставки на живых людей. Со временем Игры превратились в огромную,
+          отлаженную и строго засекреченную индустрию со своим островом, штатом
+          надсмотрщиков в масках и VIP-ложами.
+        </p>
+      </div>
+    </section>
+
+    <section id="players" class="section">
+      <div class="page-title">
+        <h2>Игроки и персонажи</h2>
+        <p>Карточки персонажей разделены на первый сезон и события второго-третьего сезонов. Нажми на карточку, чтобы открыть историю персонажа.</p>
+      </div>
+
+      <div class="season-tabs" id="playerTabs">
+        <button class="chip active" data-season="s1">1 сезон</button>
+        <button class="chip" data-season="s23">2–3 сезон</button>
+      </div>
+
+      <div class="grid" id="playersGrid"></div>
+    </section>
+
+    <section id="games" class="section">
+      <div class="page-title">
+        <h2>Игры</h2>
+        <p>Описание правил, опасности и лучших участников каждой игры по сезонам.</p>
+      </div>
+
+      <div class="season-tabs" id="gameTabs">
+        <button class="chip active" data-season="g1">1 сезон</button>
+        <button class="chip" data-season="g2">2 сезон</button>
+        <button class="chip" data-season="g3">3 сезон</button>
+      </div>
+
+      <div class="grid" id="gamesGrid"></div>
+    </section>
+
+    <section id="odds" class="section">
+      <div class="page-title">
+        <h2>Шансы на победу</h2>
+        <p>Процент победы, европейский коэффициент и американский формат. Здесь только игроки.</p>
+      </div>
+
+      <div class="grid" id="oddsGrid"></div>
+    </section>
+  </main>
+
+  <div class="modal" id="modal">
+    <div class="modal-box">
+      <button class="close-btn" id="closeModal">×</button>
+      <div class="modal-head">
+        <h2 id="modalTitle"></h2>
+        <p id="modalSubtitle"></p>
+      </div>
+      <div class="modal-content" id="modalContent"></div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    Фанатский сайт. Мы не связаны с Netflix и правообладателями сериала Squid Game.<br />
+    Squid Players — энциклопедия персонажей, игр и шансов на победу.
+  </footer>
+</body>
+</html>
